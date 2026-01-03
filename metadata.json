@@ -1,0 +1,8 @@
+{
+  "name": "AI Insight Hub",
+  "description": "A specialized AI news platform featuring political, corporate, and personal AI updates, integrated with advanced Gemini-powered search grounding and live voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
